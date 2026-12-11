@@ -1,0 +1,107 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;}
+.form{
+    width: 401px;
+    height: 615px;
+    background-color: #FFFFFF;
+    border:   black;
+    border-radius: 63px;
+    
+}
+.container{
+    background-image: url(/img/2ad659fb0ff66702e69340793690f6f96ec16d74.jpg);
+    display: flex ;
+    justify-content: center;
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    height: 1024px;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+}
+.title-form{
+    text-align: center;
+    margin-top: 54px;
+}
+.input-field{
+    display: block;
+    width: 300px;
+    margin: 15px auto;
+    height: 36px;
+    width: 228px;
+    color: black;
+    background-color: #E1DFDF;
+    font-family: "Montserrat", serif;
+          font-weight: 600;
+          font-size: 14px;
+          line-height: 100%;
+          letter-spacing: 0;
+    
+
+}
+.Zagal{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+h2{
+    font-family: "Montserrat", serif;
+          font-weight: 600;
+          font-size: 36px;
+          font-style: SemiBold;
+          line-height: 100%;
+          letter-spacing: 0;
+          margin: 30px auto;
+}
+}
+.button1{
+    margin: 30px auto;
+    background-color: #44AB3F;
+    width: 228px;
+    height: 36px;
+    color: white;
+     font-family: "Montserrat", serif;
+          font-weight: 600;
+          font-size: 16px;
+          font-style: SemiBold;
+          line-height: 100%;
+          letter-spacing: 0;
+   
+}
+h3{
+    margin: 40px auto 60px;
+}
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; 
+     
+}
+
+.btn {
+    width: 228px;
+    height:36px ;
+    background-color: #E1DFDF;
+    display: flex;
+    align-items: center;    
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     font-family: "Montserrat", serif;
+          font-weight: 600;
+          font-size: 16px;
+          font-style: SemiBold;
+          line-height: 100%;
+          letter-spacing: 0;
+    gap: 10px; 
+    img {
+    width: 25px;
+    height: 25px;}
+}
